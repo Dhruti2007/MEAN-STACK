@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Registration - Parul  University</title>
+</head>
+<body>
+    <main class="registration-form">
+        <header class="form-header">
+            <h1>Parul University</h1>
+            <p>Student Registration Form</p>
+            <p>Department of Computer Science and Engineering </p>
+        </header>
+
+        <form class="form-content" action="#" method="post">
+            <fieldset>
+                <legend>Personal Information</legend>
+
+                <!-- <div class="form-grid">
+                    <div class="form-group">
+                        <label for="department">Department Name</label>
+                        <select id="department" name="department" required>
+                            <option value="" selected disabled>Select department</option>
+                            <option value="computer-science">Computer Science</option>
+                            <option value="information-technology">Information Technology</option>
+                            <option value="business-administration">Business Administration</option>
+                            <option value="engineering">Engineering</option>
+                            <option value="arts-and-humanities">Arts and Humanities</option>
+                            <option value="science">Science</option>
+                        </select>
+                    </div> -->
+
+                    <div class="form-group">
+                        <label for="full-name">Full Name</label>
+                        <input type="text" id="full-name" name="fullName"  required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="enrollment-number">Enrollment Number</label>
+                        <input type="text" id="enrollment-number" name="enrollmentNumber"  required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email"  required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="mobile-number">Mobile Number</label>
+                        <input type="tel" id="mobile-number" name="mobileNumber"  pattern="[0-9]{10}" maxlength="10" required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="date-of-birth">Date of Birth</label>
+                        <input type="date" id="date-of-birth" name="dateOfBirth" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <span class="group-label">Gender</span>
+                        <div class="gender-options">
+                            <label>
+                                <input type="radio" name="gender" value="male" required>
+                                Male
+                            </label>
+                            <label>
+                                <input type="radio" name="gender" value="female">
+                                Female
+                            </label>
+                            <label>
+                                <input type="radio" name="gender" value="other">
+                                Other
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="address">Address</label>
+                        <textarea id="address" name="address" placeholder="Enter your complete address" required></textarea>
+                    </div>
+                </div>
+            </fieldset>
+
+            <br>
+            <br>
+
+            <fieldset>
+                <legend>Academic Information</legend>
+
+                <div class="form-grid">
+                    <div class="form-group">
+                        <label for="branch">Branch</label>
+                        <input type="text" id="branch" name="branch"  required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="semester">Semester</label>
+                        <select id="semester" name="semester" required>
+                            <option value="" selected disabled>Select semester</option>
+                            <option value="1">Semester 1</option>
+                            <option value="2">Semester 2</option>
+                            <option value="3">Semester 3</option>
+                            <option value="4">Semester 4</option>
+                            <option value="5">Semester 5</option>
+                            <option value="6">Semester 6</option>
+                            <option value="7">Semester 7</option>
+                            <option value="8">Semester 8</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="division">Division</label>
+                        <input type="text" id="division" name="division"  required>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="github-profile">GitHub Profile</label>
+                        <input type="url" id="github-profile" name="githubProfile" required>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="technical-skills">Technical Skills</label>
+                        <textarea id="technical-skills" name="technicalSkills"  required></textarea>
+                        <div class="gender-options">
+                            <label>
+                                <input type="checkbox" name="technicalSkills" value="HTML" required>
+                                HTML
+                            </label>
+                            <label>
+                                <input type="checkbox" name="technicalSkills" value="JavaScript">
+                                JavaScript
+                            </label>
+                            <label>
+                                <input type="checkbox" name="technicalSkills" value="CSS">
+                                CSS
+                            </label>
+                        </div>
+                    </div>
+
+                    <div class="form-group full-width">
+                        <label for="resume">Upload Resume</label>
+                        <input type="file" id="resume" name="resume" accept=".pdf,.doc,.docx" required>
+                    </div>
+                </div>
+            </fieldset>
+
+            <div class="form-actions">
+                <button type="submit" class="submit-button">SUBMIT</button>
+            </div>
+        </form>
+    </main>
+</body>
+</html>
